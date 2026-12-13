@@ -3,7 +3,9 @@ See also [Bernoulli society meetings](https://bernoullisociety.org/meetings)
 
 ## 2027
 
-* [EUSN 2027]() Naples, Italy, 26-30 October, 2027
+* [EUSN 2027](http://www.eusn2027.unina.it/) 9th European Conference on Social Networks, University of Naples Federico II, Naples, Italy, 26-30 October, 2027
+  * 7 January 2027 Call for organised session and workshop proposals opens, deadline 15 February 2027
+  * 15 March 2027 Call for abstracts (talks and posters) opens, deadline 15 May 2027
 * [Sunbelt 2027](https://www.insna.org/events/sunbelt-2027-montreal) Montréal, QC, Canada at Le Centre Sheraton Montreal Hotel from June 21-26, 2027.
   * Call for Workshops - deadline to submit is November 6, 2026
   * proposals for oral presentations and posters via Whova until Monday, February 1, 2027, 11:59 PM ET.
