@@ -3,6 +3,7 @@ See also [Bernoulli society meetings](https://bernoullisociety.org/meetings)
 
 ## 2027
 
+* [EUSN 2027]() Naples, Italy, 26-30 October, 2027
 * [Sunbelt 2027](https://www.insna.org/events/sunbelt-2027-montreal) Montréal, QC, Canada at Le Centre Sheraton Montreal Hotel from June 21-26, 2027.
   * Call for Workshops - deadline to submit is November 6, 2026
   * proposals for oral presentations and posters via Whova until Monday, February 1, 2027, 11:59 PM ET. 
