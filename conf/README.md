@@ -6,7 +6,9 @@ See also [Bernoulli society meetings](https://bernoullisociety.org/meetings)
 * [EUSN 2027]() Naples, Italy, 26-30 October, 2027
 * [Sunbelt 2027](https://www.insna.org/events/sunbelt-2027-montreal) Montréal, QC, Canada at Le Centre Sheraton Montreal Hotel from June 21-26, 2027.
   * Call for Workshops - deadline to submit is November 6, 2026
-  * proposals for oral presentations and posters via Whova until Monday, February 1, 2027, 11:59 PM ET. 
+  * proposals for oral presentations and posters via Whova until Monday, February 1, 2027, 11:59 PM ET.
+* [Computational Social Science](https://as27.soziologie.mzes.uni-mannheim.de/index.php/call-for-papers-and-registration/), AS Conference 2027, June 23–25
+  * Submit your abstract as pdf (max. 2 pages, including references and, if any, figures/tables) by January 31, 2027 both through the [conference submission system](https://www.conftool.net/as2027/) and by email to Raphael Heiberger and Carsten Schwemmer (raphael.heiberger@sowi.uni-stuttgart.de, carsten.schwemmer@lmu.de). In your email, please indicate that you would like your contribution to be considered for the Computational Social Science panel. 
 * [NetSci 2027](https://netsci2027.github.io/) TU Dresden, Germany, from 17 to 21 May 2027
   * satellites and the school on 17–18 May, followed by the main conference from 18 to 21 May
   * deadline to submit is 1 December 2026.
