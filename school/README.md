@@ -2,7 +2,7 @@
 
 ## Video 2026
 
-[Recorded Courses in Network Analysis, Bayesian Modelling and Statistical Computing – PR Stats](./PR_Stats.pdf)
+[Recorded Courses in Network Analysis, Bayesian Modelling and Statistical Computing – PR Stats](./PR_Stats26.pdf)
 
 ## Autumn school on hypergraphs 2023
 October 12, 2023, from 11 am - 3 pm UTC (or 12 noon - 4 pm UK time) on Zoom:
